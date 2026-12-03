@@ -1,0 +1,68 @@
+
+# ==========================================
+# KiCad - Archivos temporales y auxiliares
+# ==========================================
+
+# Archivos de bloqueo
+*.lck
+
+# Archivos de respaldo
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_pro-bak
+*.zip
+
+# Archivos temporales
+*.tmp
+*.swp
+*.swo
+*~
+
+# Autosave y recuperación
+*-autosave.kicad_pcb
+*-autosave.kicad_sch
+
+# Caché y datos temporales
+__pycache__/
+*.pyc
+
+# Netlist y ficheros intermedios
+*.net
+
+# Archivos de simulación SPICE
+*.raw
+*.cir
+*.log
+
+# Archivos de fabricación generados
+# Descomentar si no quieres versionarlos
+# Gerber/
+# Gerbers/
+# Drill/
+# Fabricacion/
+
+# Archivos de salida de impresión
+*.pdf
+
+# ==========================================
+# Archivos locales de usuario
+# ==========================================
+
+# Preferencias y estado de ventanas
+*.kicad_wks-rescue
+*.kicad_prl
+
+# Archivos de historial y recuperación
+*.kicad_sch.lck
+*.kicad_pcb.lck
+*.kicad_pro.lck
+
+# ==========================================
+# Sistema operativo
+# ==========================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
